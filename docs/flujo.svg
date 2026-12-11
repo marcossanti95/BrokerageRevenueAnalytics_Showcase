@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="820" height="400" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8a8a"/></marker></defs>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1f1f1f">De las exportaciones del back office a los ingresos por servicio y por comercial</text>
+
+  <g fill="none" stroke="#8a8a8a" stroke-width="1.25">
+    <path d="M204 85H250" marker-end="url(#a)"/>
+    <path d="M204 155H250" marker-end="url(#a)"/>
+    <path d="M204 215H226V170H250" marker-end="url(#a)"/>
+    <path d="M454 85H470V115H486" marker-end="url(#a)"/>
+    <path d="M454 155H470V135H486" marker-end="url(#a)"/>
+    <path d="M204 275H470V160H486" marker-end="url(#a)"/>
+    <path d="M636 125H662V90H676" marker-end="url(#a)"/>
+    <path d="M636 125H662V200H676" marker-end="url(#a)"/>
+    <path d="M204 330H814V95H808" marker-end="url(#a)"/>
+  </g>
+
+  <g fill="none" stroke="#8a8a8a" stroke-width="1.25">
+    <rect x="24" y="62" width="180" height="46" rx="8"/>
+    <rect x="24" y="132" width="180" height="46" rx="8"/>
+    <rect x="24" y="192" width="180" height="46" rx="8"/>
+    <rect x="24" y="252" width="180" height="46" rx="8"/>
+    <rect x="24" y="310" width="180" height="40" rx="8"/>
+    <rect x="250" y="55" width="204" height="60" rx="8"/>
+    <rect x="250" y="125" width="204" height="60" rx="8"/>
+  </g>
+  <rect x="486" y="80" width="150" height="90" rx="8" fill="#217346" fill-opacity="0.10" stroke="#217346" stroke-width="1.5"/>
+  <rect x="676" y="55" width="126" height="80" rx="8" fill="#217346" fill-opacity="0.18" stroke="#217346" stroke-width="2"/>
+  <rect x="676" y="160" width="126" height="80" rx="8" fill="#217346" fill-opacity="0.18" stroke="#217346" stroke-width="2"/>
+
+  <g fill="#1f1f1f">
+    <text x="36" y="82">Boletos (Crudo)</text>
+    <text x="36" y="99" font-size="11.5" fill="#5f6368">exportación del back office</text>
+    <text x="36" y="152">Notas de débito</text>
+    <text x="36" y="169" font-size="11.5" fill="#5f6368">administración, comisiones</text>
+    <text x="36" y="212">Dólar de referencia</text>
+    <text x="36" y="229" font-size="11.5" fill="#5f6368">tabla TC, diaria</text>
+    <text x="36" y="272">Maestro de cuentas</text>
+    <text x="36" y="289" font-size="11.5" fill="#5f6368">ejecutivo y productor</text>
+    <text x="36" y="335">AUM administrado (mes)</text>
+
+    <text x="262" y="78" font-weight="600">Limpio · Power Query</text>
+    <text x="262" y="96" font-size="11.5" fill="#444">ticker, moneda, plazo, montos</text>
+    <text x="262" y="110" font-size="11.5" fill="#444">pesificados, mercado y tipo</text>
+    <text x="262" y="148" font-weight="600">Limpio ND · Power Query</text>
+    <text x="262" y="166" font-size="11.5" fill="#444">servicio, arancel sin IVA y</text>
+    <text x="262" y="180" font-size="11.5" fill="#444">volumen implícito por tasa</text>
+
+    <text x="498" y="104" font-weight="600">Consolidado</text>
+    <text x="498" y="124" font-size="11.5" fill="#333">un registro por boleto</text>
+    <text x="498" y="140" font-size="11.5" fill="#333">o nota de débito, con</text>
+    <text x="498" y="156" font-size="11.5" fill="#333">ejecutivo y productor</text>
+
+    <text x="688" y="80" font-weight="600">TD DATO</text>
+    <text x="688" y="98" font-size="11.5" fill="#333">servicio, mercado,</text>
+    <text x="688" y="113" font-size="11.5" fill="#333">operación y mes</text>
+    <text x="688" y="185" font-weight="600">TD COM</text>
+    <text x="688" y="203" font-size="11.5" fill="#333">ejecutivo, productor</text>
+    <text x="688" y="218" font-size="11.5" fill="#333">y cliente</text>
+  </g>
+  <text x="24" y="382" font-size="12" fill="#5f6368">Rutina: pegar las dos exportaciones, Actualizar todo y filtrar los tableros por fecha, tipo de servicio o comercial.</text>
+</svg>
