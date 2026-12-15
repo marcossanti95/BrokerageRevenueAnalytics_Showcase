@@ -8,7 +8,7 @@ Com. Ext   =VLOOKUP(Consolidado[[#This Row],[Cuenta]],Comit!A:N,14,FALSE)    pro
 
 Rotación de las carteras administradas (hoja TD DATO)
 -----------------------------------------------------
-Rotación = (volumen operado del mes / 2) / AUM administrado del mes
+Rotación = (volumen operado en BYMA del mes / 2) / AUM administrado del mes
 
 El AUM incluye solo cuentas con administración discrecional (sin tesorerías ni carteras que maneja el cliente).
 Se divide por 2 porque cada peso que rota aparece dos veces en el volumen: al vender y al volver a comprar.
